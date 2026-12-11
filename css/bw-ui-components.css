@@ -1,0 +1,109 @@
+/* ----------- Section 1. REPORT CARD ELEMENTS ----------*/
+.ride-report-card {
+  max-width: 300px;
+  border: 1px solid #000000;
+  font-family: Calibri, "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  color: #1b2828;
+}
+
+.rrc-topbar {
+  background: #000000;
+  color: #ffffff;
+  font-family: verdana, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  height: 30px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 12px 0 12px;
+}
+
+.rrc-topbar::before {
+  content: "";
+  display: inline-block;
+  width: 32px;
+  height: 22px;
+  margin-top: -6px;
+  flex-shrink: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 22' preserveAspectRatio='xMidYMid meet' fill='none' stroke='%23FFD700' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='6.5' cy='15.5' r='5'/%3E%3Ccircle cx='25.5' cy='15.5' r='5'/%3E%3Cpath d='M6.5 15.5 L14.5 15.5 L21.8 8.5 L11.8 8.5 Z'/%3E%3Cpath d='M14.5 15.5 L10.8 5.8 M8.8 5.8 H12.8'/%3E%3Cpath d='M25.5 15.5 L21.0 6.2 H23.8 C25.2 6.2 25.2 8.8 23.5 8.8'/%3E%3C/svg%3E");
+}
+    
+.rrc-header {
+  background: #485175;
+  color: #ffffff;
+  padding: 12px 12px 14px;
+}
+
+.rrc-header h2 {
+  margin: 0 0 4px 0;
+  font-size: 24px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.rrc-date {
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.rrc-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px 8px;
+  background: #efefef;
+  padding: 16px 12px;
+}
+
+.rrc-kpi-val {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.2;
+}
+
+.rrc-kpi-lbl {
+  font-size: 13px;
+  color: #666666;
+  margin-top: 2px;
+}
+
+.rrc-metrics-wrap {
+  padding: 14px 12px 12px;
+  background: #ffffff;
+}
+
+.rrc-metrics-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 10px 0;
+}
+
+.rrc-metrics {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.rrc-metrics td {
+  padding: 4px 0;
+  border: none;
+  color: #1b2828;
+}
+
+.rrc-lbl {
+  width: 65%;
+}
+
+.rrc-val {
+  width: 35%;
+}
